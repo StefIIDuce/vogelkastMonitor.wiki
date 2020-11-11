@@ -1,7 +1,7 @@
 # De hardware
 ### 1. Raspberry Pi 4 B
 ![RPi foto niet gevonden](https://media.s-bol.com/Yo1NMokEBKY/550x356.jpg)
-### 2. SD card
+### 2. micro SD card
 ![Micro SD foto niet gevonden](https://www.u-buy.be/productimg/?image=aHR0cHM6Ly9pbWFnZXMtbmEuc3NsLWltYWdlcy1hbWF6b24uY29tL2ltYWdlcy9JLzcxTk1ieXVoM3NMLl9TUzQwMF8uanBn.jpg)
 ### 3. Raspberry Pi Noir Camera V2
 ![Noir camera foto niet gevonden](https://www.raspberrypi.org/homepage-9df4b/static/f8c7bea09fcced71740e59a9cda08b64/ae23f/52031db0cb54448ba5752f6fc6c4017336bc1154_pi-camera-noir-front-1227x1080.jpg)
