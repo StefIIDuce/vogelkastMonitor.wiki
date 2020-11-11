@@ -33,6 +33,6 @@ Voor het toegankelijk maken van de files wordt gebruik gemaakt van apache2 serve
 ## Wifi netwerk
 De reden voor een wifi verbinding is omdat de opstelling in een afgelegen gebied moet kunnen functioneren waar Ethernet niet toepasbaar is. De meet data en video's moeten ook van de RPi gehaald kunnen worden zonder het nest te storen. Een GSM verbinding wordt niet gebruikt omdat de pakketten te groot zijn.
 ## script
-Het installeren van de software vereist niet veel werk. Het meeste werk zit zich meer in het voorbereiden van het RPi os. Het installatie script zelf regelt alles van installeren van software, maken van folders en plaatsen van config files op een deel na. Dit is het aanpassen van de crontab folder, omdat deze beveiligd is moet deze manueel aangepast worden. Voor meer informatie zie de README file in de Code tab boven.
+Het installeren van de software vereist niet veel werk. Het meeste werk zit zich meer in het voorbereiden van het RPi os. Het installatie script zelf regelt alles van installeren van software, maken van folders en plaatsen van config files op een deel na. Dit is het aanpassen van de crontab folder, omdat deze beveiligd is moet deze manueel aangepast worden. Voor meer informatie zie de README file in de Code tab boven of de link onder.
 
 [README.md](https://github.com/StefIIDuce/vogelkastMonitor/blob/main/README.md)
