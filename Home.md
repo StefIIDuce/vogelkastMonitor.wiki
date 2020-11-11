@@ -14,7 +14,7 @@ De volgende componenten zullen nodig zijn voor het project:
 * Victron Solar Panel 30W-12V Poly 655x350x25mm
 * A 12V lead-acid battery with a maximum of 4A (BP20-12-B1)
 
-[Hardware](https://github.com/StefIIDuce/vogelkastMonitor/wiki/Onderdelen)
+[De hardware](https://github.com/StefIIDuce/vogelkastMonitor/wiki/Onderdelen)
 ## Opbouw
 De opstelling op de RPi bestaat uit de camera, PIR- en DHT sensoren. De camera is aangesloten op de connector op de RPi en de andere componenten zijn verbonden met de GPIO pinnen. Voor het verbindingsschema volg de link.
 
