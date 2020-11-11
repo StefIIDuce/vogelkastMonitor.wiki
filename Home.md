@@ -6,7 +6,7 @@ te stellen aan de eigenaar via een wifi verbinding. Hier bovenop worden ook nog 
 ## Onderdelen
 De volgende componenten zullen nodig zijn voor het project:
 * Raspberry pi 4 B
-* micro SD card of 16GB or more
+* micro SD card van 16GB of meer
 * Raspberry Pi Noir Camera V2
 * PIR sensor
 * 2x DHT11 sensors
