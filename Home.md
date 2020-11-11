@@ -18,7 +18,7 @@ De volgende componenten zullen nodig zijn voor het project:
 ## Opbouw
 De opstelling op de RPi bestaat uit de camera, PIR- en DHT sensoren. De camera is aangesloten op de connector op de RPi en de andere componenten zijn verbonden met de GPIO pinnen. Voor het verbindingsschema volg de link.
 
-
+[Schema en aansluiting](https://github.com/StefIIDuce/vogelkastMonitor/wiki/Opbouw)
 # Installatie
 ## Het programma
 Het python programma is opgedeeld in vijf delen. Het eerste is initialisatie van variabelen en declaraties. Het tweede maakt de opnames en slaat deze op in een folder. Het derde maakt de temperatuur metingen en slaat hun resultaten op in een tekst file. Het vierde update alle variabelen en formatteert de opnames. Het laatste is de main lus, deze plaatst ook alle files en vid's in de web server folder.
